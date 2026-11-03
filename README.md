@@ -14,6 +14,13 @@ Every push to `main` deploys through Cloudflare Workers Builds (`npx wrangler de
 - `worker.js`: serves `site/` and handles `POST /api/lead` (quote form). Leads are emailed to pisina.gr@gmail.com
   from form@spartakos-pisina.com through Cloudflare Email Routing of the spartakos-pisina.com zone (same as site 1).
 
+## Specialisation (owner decision 2026-11-03)
+
+Each Spartakos pool site owns its own topics so they do not compete for the same searches. This site owns
+**the Greek islands and regions outside Attica** (Cyclades, Dodecanese/Crete, Ionian, North Aegean, Thessaly/Macedonia,
+Peloponnese/Sterea) and island logistics (ferry, water, meltemi). Do not add Attica area pages, small/mini pool pages,
+liner-renovation pages or villa/holiday-rental pages here: other sites own those. Removed pages 301 in `worker.js` (MOVED).
+
 ## Content rules (owner)
 
 Prefab pools only, never concrete pools. No prices, only "price on request". Light theme. Texts must not repeat

@@ -1,11 +1,7 @@
 {
 "/": [
-"82519288f7ea",
-"2026-10-30"
-],
-"/anakainisi-pisinas/": [
-"fadf0fae6565",
-"2026-10-30"
+"d7424762c02b",
+"2026-11-03"
 ],
 "/apolymansi-nerou/": [
 "686ac90dea13",
@@ -24,8 +20,8 @@
 "2026-10-30"
 ],
 "/en/": [
-"3eb681202735",
-"2026-10-30"
+"0d1cf7fdbab0",
+"2026-11-03"
 ],
 "/en/contact/": [
 "a10b1067c5af",
@@ -76,32 +72,36 @@
 "2026-10-30"
 ],
 "/erga/": [
-"e0f2694dbe61",
-"2026-10-30"
+"5fb38fdfe151",
+"2026-11-03"
 ],
 "/erotiseis/": [
 "947e9447bfa4",
 "2026-10-30"
 ],
 "/liner-pisinas/": [
-"4c744b39e0ec",
-"2026-10-30"
+"d6018dc25cb2",
+"2026-11-03"
 ],
 "/michanostasio-pisinas/": [
 "dfb5149ecc6f",
 "2026-10-30"
 ],
-"/mikri-pisina/": [
-"bfb5154dbe3a",
-"2026-10-30"
-],
 "/odigos/": [
-"534fd6e7aa0d",
-"2026-10-30"
+"3ffbd58af52f",
+"2026-11-03"
 ],
 "/odigos/chroma-nerou/": [
 "f28fd319adef",
 "2026-10-30"
+],
+"/odigos/nero-gia-pisina-se-nisi/": [
+"fad5ed8b83c4",
+"2026-11-03"
+],
+"/odigos/pisina-kai-meltemi/": [
+"384ccc824970",
+"2026-11-03"
 ],
 "/odigos/proti-sezon/": [
 "32bda03bb4e9",
@@ -116,68 +116,40 @@
 "2026-10-30"
 ],
 "/perioxes/": [
-"4fd13ffd5896",
-"2026-10-30"
-],
-"/perioxes/anatoliki-attiki/": [
-"802c07ea85f9",
-"2026-10-30"
+"71dc5f152a45",
+"2026-11-03"
 ],
 "/perioxes/dodekanisa-kriti/": [
-"df09f3142a27",
-"2026-10-30"
+"082f57d9b548",
+"2026-11-03"
 ],
 "/perioxes/ionio/": [
 "02294b6c1866",
 "2026-10-30"
 ],
 "/perioxes/kyklades/": [
-"8f20ecda0058",
-"2026-10-30"
-],
-"/perioxes/mesogeia/": [
-"9c12d5c22daa",
-"2026-10-30"
-],
-"/perioxes/nisia-saronikou/": [
-"1d5249eb6be7",
-"2026-10-30"
-],
-"/perioxes/notia-proastia/": [
-"db4bb59b4871",
-"2026-10-30"
+"ddced3ffa377",
+"2026-11-03"
 ],
 "/perioxes/peloponnisos-sterea/": [
-"2508e96b03d8",
-"2026-10-30"
-],
-"/perioxes/saronikos-akti/": [
-"799ea3db81ff",
-"2026-10-30"
+"82248c60d227",
+"2026-11-03"
 ],
 "/perioxes/thessalia-makedonia/": [
 "d9f96c8817dc",
 "2026-10-30"
 ],
-"/perioxes/voreia-proastia/": [
-"e78169a59976",
-"2026-10-30"
-],
 "/perioxes/voreio-aigaio/": [
-"a0de550561d9",
-"2026-10-30"
-],
-"/pisina-gia-katalymata/": [
-"203f86242cf8",
-"2026-10-30"
+"7589eb358a28",
+"2026-11-03"
 ],
 "/pisina-prokat/": [
 "1ecdb58e028c",
 "2026-10-30"
 ],
 "/pisina-se-nisi/": [
-"448a64de2572",
-"2026-10-30"
+"d4bb88ac26dd",
+"2026-11-03"
 ],
 "/pisina-skimmer/": [
 "9391526cc221",

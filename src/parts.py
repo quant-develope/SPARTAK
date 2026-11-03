@@ -79,7 +79,7 @@ T = {
 
 NAV = {
     "el": [("/pisina-prokat/", "Πισίνες προκάτ"), ("/liner-pisinas/", "Liner"), ("/erga/", "Έργα"),
-           ("/perioxes/", "Περιοχές"), ("/odigos/", "Οδηγός"), ("/erotiseis/", "Ερωτήσεις")],
+           ("/perioxes/", "Νησιά & περιοχές"), ("/odigos/", "Οδηγός"), ("/erotiseis/", "Ερωτήσεις")],
     "en": [("/en/prefab-pools/", "Prefab pools"), ("/en/pool-liner/", "Liner"), ("/en/projects/", "Projects"),
            ("/en/pools-on-islands/", "Islands"), ("/en/faq/", "Questions")],
 }
@@ -87,15 +87,18 @@ NAV = {
 MENU = {
     "el": [
         ("Πισίνες", [("/pisina-prokat/", "Πισίνα προκάτ: πώς είναι φτιαγμένη"), ("/pisina-skimmer/", "Πισίνα με skimmer"),
-                     ("/pisina-yperxeilisis/", "Πισίνα υπερχείλισης"), ("/mikri-pisina/", "Μικρή πισίνα για αυλή"),
-                     ("/yperypsomeni-pisina/", "Υπερυψωμένη πισίνα"), ("/diastaseis-pisinas/", "Διαστάσεις πισίνας"),
-                     ("/pisina-gia-katalymata/", "Πισίνα για βίλα & κατάλυμα")]),
+                     ("/pisina-yperxeilisis/", "Πισίνα υπερχείλισης"),
+                     ("/yperypsomeni-pisina/", "Υπερυψωμένη πισίνα"), ("/diastaseis-pisinas/", "Διαστάσεις πισίνας")]),
         ("Κατασκευή", [("/pos-kataskevazoume/", "Πώς κατασκευάζουμε"), ("/egkrisi-mikris-klimakas/", "Έγκριση μικρής κλίμακας"),
                        ("/liner-pisinas/", "Liner & χρώματα"), ("/michanostasio-pisinas/", "Μηχανοστάσιο & φίλτρο"),
                        ("/apolymansi-nerou/", "Αλάτι, χλώριο, pH"), ("/thermansi-pisinas/", "Θέρμανση πισίνας")]),
-        ("Μετά την κατασκευή", [("/syntirisi-pisinas/", "Συντήρηση"), ("/anakainisi-pisinas/", "Ανακαίνιση & νέο liner"),
+        ("Μετά την κατασκευή", [("/syntirisi-pisinas/", "Συντήρηση"),
                                 ("/odigos/", "Οδηγός πισίνας")]),
-        ("Εταιρεία", [("/erga/", "Έργα"), ("/perioxes/", "Περιοχές"), ("/pisina-se-nisi/", "Πισίνα σε νησί"),
+        ("Νησιά & περιφέρεια", [("/pisina-se-nisi/", "Πισίνα σε νησί"), ("/perioxes/kyklades/", "Κυκλάδες"),
+                                ("/perioxes/dodekanisa-kriti/", "Δωδεκάνησα & Κρήτη"), ("/perioxes/ionio/", "Ιόνια νησιά"),
+                                ("/perioxes/voreio-aigaio/", "Βόρειο Αιγαίο"), ("/odigos/nero-gia-pisina-se-nisi/", "Νερό για πισίνα σε νησί"),
+                                ("/perioxes/", "Όλες οι περιοχές")]),
+        ("Εταιρεία", [("/erga/", "Έργα"),
                       ("/erotiseis/", "Συχνές ερωτήσεις"), ("/epikoinonia/", "Επικοινωνία")]),
     ],
     "en": [

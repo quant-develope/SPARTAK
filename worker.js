@@ -8,6 +8,19 @@ const FROM = "form@spartakos-pisina.com";
 const TO = "pisina.gr@gmail.com";
 const MAX_FIELD = 2000;
 
+// Pages removed on 2026-11-03 when this site was narrowed to islands and regions outside Attica.
+const MOVED = {
+  "/mikri-pisina/": "/diastaseis-pisinas/",
+  "/anakainisi-pisinas/": "/liner-pisinas/",
+  "/pisina-gia-katalymata/": "/pisina-yperxeilisis/",
+  "/perioxes/notia-proastia/": "/perioxes/",
+  "/perioxes/voreia-proastia/": "/perioxes/",
+  "/perioxes/mesogeia/": "/perioxes/",
+  "/perioxes/anatoliki-attiki/": "/perioxes/",
+  "/perioxes/saronikos-akti/": "/perioxes/",
+  "/perioxes/nisia-saronikou/": "/pisina-se-nisi/",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -16,6 +29,8 @@ export default {
       // one address for Google: the old workers.dev address and www. are moved permanently to SITE_URL
       return Response.redirect(site.origin + url.pathname + url.search, 301);
     }
+    const moved = MOVED[url.pathname] || MOVED[url.pathname + "/"];
+    if (moved) return Response.redirect(site.origin + moved, 301);
     if (url.pathname !== "/api/lead") return env.ASSETS.fetch(request);
     if (request.method !== "POST") return json({ success: false, message: "POST only" }, 405);
     const origin = request.headers.get("Origin");

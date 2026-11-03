@@ -24,10 +24,10 @@ def home():
     hero = """<section class="hero">
  %s
  <div class="wrap hero-in">
-  <p class="kicker">Pisina Prokat Greece · Athens</p>
-  <h1>Prefab pools for homes and villas across Greece</h1>
-  <p class="lead">Galvanised steel walls, a watertight liner with a 10-year written warranty, and one team from the site visit to the first swim. Athens, the islands and the mainland.</p>
-  <div class="hero-cta"><a class="btn" href="#quote">Ask for a quote</a><a class="btn btn-light" href="/en/projects/">See our projects</a></div>
+  <p class="kicker">Pisina Prokat Greece · Islands and regions</p>
+  <h1>Prefab pools on the Greek islands and across Greece</h1>
+  <p class="lead">Panels that fit on one truck and travel on the regular ferry, a liner with a 10-year written warranty, and one team that plans shipping, water and the crew's stay. Cyclades, Dodecanese, Crete, Ionian, North Aegean and the mainland.</p>
+  <div class="hero-cta"><a class="btn" href="#quote">Ask for a quote</a><a class="btn btn-light" href="/en/pools-on-islands/">Pools on the islands</a></div>
  </div>
 </section>
 <section class="stats"><div class="wrap"><ul>
@@ -39,8 +39,8 @@ def home():
 """ % pic("pisina-thea-thalassa-veranta", "Prefab pool on a terrace overlooking the sea", "100vw", eager=True)
     body = sec("Three ways to have a pool", """<p style="max-width:60ch">Every pool we build is prefabricated: the same steel frame and the same liner. What changes is how the water circulates and how the pool sits on your plot.</p>""" + cards([
         ("/en/skimmer-pool/", "pisina-xylini-stefani-gazon", "Skimmer pool", "The simple, popular choice for family homes and holiday houses."),
-        ("/en/overflow-pool/", "pisina-yperxeilisi-skouro-liner", "Overflow pool", "Water level with the deck, like a mirror. For villas and rentals."),
-        ("/en/pool-sizes/", "pisina-yperypsomeni-kanapes", "Small or raised", "For town gardens and sloping plots. Less digging, same quality."),
+        ("/en/overflow-pool/", "pisina-yperxeilisi-skouro-liner", "Overflow pool", "Water level with the deck, joining the sea on the horizon. For plots with a view."),
+        ("/en/pool-sizes/", "pisina-yperypsomeni-kanapes", "Raised", "For rocky ground and sloping island plots. Less digging, same quality."),
     ], "cards-big"), narrow=False, kicker="Pool types")
     body += sec("", split("panels-trigona-antistirixis", "Galvanised panels and braces of a prefab pool",
         """<p class="kicker">Behind the liner</p><h2>A steel frame and a watertight skin</h2>
@@ -65,8 +65,8 @@ def home():
         ("Do you build on the islands?", 'Yes, from Mykonos and Rhodes to Corfu and Limnos. See <a href="/en/pools-on-islands/">how island projects work</a>.'),
     ]
     body += faq_block(faq, "en")
-    return N("/en/", "Prefab Swimming Pools in Greece | Pisina Prokat Greece",
-             "Prefab swimming pools in Athens, the Greek islands and mainland Greece: galvanised steel panels, PVC liner with a 10-year warranty, skimmer or overflow. Free quote.",
+    return N("/en/", "Prefab Pools on the Greek Islands | Pisina Prokat Greece",
+             "Prefab swimming pools on the Greek islands and in mainland Greece, shipped by ferry: galvanised steel panels, PVC liner with a 10-year warranty, skimmer or overflow. Free quote.",
              "Prefab pools", "", "pisina-thea-thalassa-veranta", "", body, alt="/", home_hero=hero, cls="home", faq=faq, faq_inline=True, no_quote=True)
 
 
