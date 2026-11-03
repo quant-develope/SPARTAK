@@ -109,14 +109,15 @@ def head(p):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap">
-<link rel="preload" as="image" href="/img/{hero}-960.webp" imagesrcset="{herosrcset}" imagesizes="100vw">
+<link rel="preload" as="image" href="{herohref}" imagesrcset="{herosrcset}" imagesizes="100vw">
 <link rel="stylesheet" href="/assets/style.css?v={ver}">
 {lds}
 </head>
 """.format(lang=lang, title=esc(p["title"]), desc=esc(p["desc"]), url=url, alt=alt,
            ogtype="article" if p.get("article") else "website", site=esc(BIZ["name"][lang]),
            locale="el_GR" if lang == "el" else "en_GB", og=og_img, hero=p["hero"],
-           herosrcset=parts.srcset(p["hero"]), ver=parts.VER, lds=lds,
+           herosrcset=parts.srcset(p["hero"]),
+           herohref="/img/%s-%d.webp" % (p["hero"], 960 if "-960.webp" in parts.srcset(p["hero"]) else 480), ver=parts.VER, lds=lds,
            robots='\n<meta name="robots" content="noindex">' if p.get("noindex") else "")
 
 
