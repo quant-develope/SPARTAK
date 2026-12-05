@@ -2,7 +2,7 @@
 (function () {
   var en = document.documentElement.lang === "en";
   var WA = "306936505824";
-  var EMAIL = "pisina.gr@gmail.com";
+  var EMAIL = "pisinagr@gmail.com";
 
   // menu: close on link click or outside tap
   var menu = document.querySelector(".menu");

@@ -256,11 +256,11 @@ def contact():
 
 
 def privacy():
-    body = sec("", """<div class="prose"><p>The website “Pisina Prokat Greece” belongs to Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece (pisina.gr@gmail.com).</p>
+    body = sec("", """<div class="prose"><p>The website “Pisina Prokat Greece” belongs to Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece (pisinagr@gmail.com).</p>
 <h2>What we receive</h2><p>When you send the quote form, we receive by email the details you entered: name, phone, area, size and message. If you write to us on WhatsApp, Viber or email, we receive what you send there.</p>
 <h2>Why</h2><p>Only to reply and send you a quote. We do not sell or share your details for advertising, and we send no newsletters.</p>
 <h2>Cookies</h2><p>No tracking or advertising cookies. Fonts are loaded from Google Fonts.</p>
-<h2>Your rights</h2><p>Ask for access, correction or deletion at pisina.gr@gmail.com. You may also complain to the Hellenic Data Protection Authority.</p></div>""")
+<h2>Your rights</h2><p>Ask for access, correction or deletion at pisinagr@gmail.com. You may also complain to the Hellenic Data Protection Authority.</p></div>""")
     return N("/en/privacy/", "Privacy Policy | Pisina Prokat Greece", "How we use the details you send through the quote form.",
              "Privacy policy", "Short and clear: what we receive, why, and how to delete it.",
              "pisina-tirkouaz-nero", "Pool with turquoise water", body, short="Privacy", alt="/aporrito/", no_quote=True)
