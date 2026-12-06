@@ -25,3 +25,5 @@ liner-renovation pages or villa/holiday-rental pages here: other sites own those
 
 Prefab pools only, never concrete pools. No prices, only "price on request". Light theme. Texts must not repeat
 spartakos-pisina.com: write new wording for every page. Commit `src/` and `site/` together.
+
+Builds: push to `main` starts Cloudflare Workers Builds through the Cloudflare GitHub app. If a push gets no "Workers Builds" check on GitHub, the app link is broken (happened 2026-12-04, reconnected 2026-12-06): GitHub → Settings → Applications → Cloudflare Workers and Pages.
