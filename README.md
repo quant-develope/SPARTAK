@@ -1,5 +1,11 @@
 # Πισίνα Προκάτ Ελλάδα (Pisina Prokat Greece): second Spartakos pools site
 
+> **2026-12-26: this site is merged into spartakos-pisina.com.** `worker.js` now answers every request with a
+> permanent 301 to the closest page of the main site (map in `TARGET`). The owner chose one strong site
+> instead of several similar ones. The old pages are kept in `site/` and `src/`; to bring the site back,
+> restore the previous `worker.js` from git history.
+
+
 Live: https://spartak.unknwn-creation.workers.dev/ (Cloudflare Worker `spartak`).
 Every push to `main` deploys through Cloudflare Workers Builds (`npx wrangler deploy`, see `wrangler.jsonc`).
 
